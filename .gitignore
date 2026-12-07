@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# User chat data & generated index artifacts
+data/
+chunks.json
+embeddings.npy
+
+# OS files
+.DS_Store
